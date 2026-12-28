@@ -42,16 +42,6 @@ What drives visitor satisfaction and spending at Hilite Mall, and what should it
 - 22 responses were collected within a single hour on 3 Dec
 - Spend and ratings are self-reported
 
-## Repository structure
-
-```
-.
-├── README.md
-├── data/
-│   ├── raw/        # Google Form export (unchanged)
-│   └── cleaned/    # cleaned dataset
-├── dashboard/      # Power BI (.pbix) file
-└── presentation/   # slide deck
 ```
 
 ## Tools
